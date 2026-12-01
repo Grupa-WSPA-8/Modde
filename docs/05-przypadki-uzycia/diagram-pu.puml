@@ -1,0 +1,33 @@
+@startuml diagram-pu
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Twórca gier" as TG
+actor "Odbiorca gry" as OG
+actor "System operacyjny\nurządzenia" as OS
+
+rectangle "Modde" {
+  usecase "UC-01\nUtwórz projekt gry" as UC01
+  usecase "UC-02\nWczytaj projekt gry" as UC02
+  usecase "UC-03\nZbuduj scenę gry" as UC03
+  usecase "UC-04\nUłóż program z klocków" as UC04
+  usecase "UC-05\nUruchom grę w edytorze" as UC05
+  usecase "UC-06\nZapisz projekt gry" as UC06
+  usecase "UC-07\nEksportuj grę" as UC07
+  usecase "UC-08\nZagraj w otrzymaną grę" as UC08
+}
+
+TG -- UC01
+TG -- UC02
+TG -- UC03
+TG -- UC04
+TG -- UC05
+TG -- UC06
+TG -- UC07
+OG -- UC08
+
+UC02 -- OS
+UC06 -- OS
+UC07 -- OS
+UC08 -- OS
+@enduml

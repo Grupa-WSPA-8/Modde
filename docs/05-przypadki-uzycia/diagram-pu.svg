@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="743px" preserveAspectRatio="none" style="width:596px;height:743px;background:#FFFFFF;" version="1.1" viewBox="0 0 596 743" width="596px" zoomAndPan="magnify"><defs/><g><!--MD5=[bc8af9072c3e812b6cfad7759fa71a25]
+cluster Modde--><g id="cluster_Modde"><rect fill="none" height="730" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:1.0;" width="282" x="137" y="7"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="48" x="254" y="22.5625">Modde</text></g><g id="elem_UC01"><ellipse cx="277.9594" cy="68.956" fill="#F1F1F1" rx="98.4594" ry="26.956" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="41" x="257.4594" y="63.5791">UC-01</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="216.4594" y="80.5185">Utwórz projekt gry</text></g><g id="elem_UC02"><ellipse cx="277.9092" cy="157.956" fill="#F1F1F1" rx="103.4092" ry="26.956" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="255.9092" y="152.5791">UC-02</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="130" x="212.9092" y="169.5185">Wczytaj projekt gry</text></g><g id="elem_UC03"><ellipse cx="277.8026" cy="246.956" fill="#F1F1F1" rx="92.8026" ry="26.956" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="255.8026" y="241.5791">UC-03</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="220.3026" y="258.5185">Zbuduj scenę gry</text></g><g id="elem_UC04"><ellipse cx="277.849" cy="336.0698" fill="#F1F1F1" rx="123.349" ry="27.0698" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="255.849" y="330.6928">UC-04</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="159" x="198.349" y="347.6323">Ułóż program z klocków</text></g><g id="elem_UC05"><ellipse cx="277.778" cy="425.8556" fill="#F1F1F1" rx="124.778" ry="27.3556" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="255.778" y="420.4786">UC-05</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="163" x="196.278" y="437.4181">Uruchom grę w edytorze</text></g><g id="elem_UC06"><ellipse cx="277.8381" cy="515.956" fill="#F1F1F1" rx="96.3381" ry="26.956" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="255.8381" y="510.5791">UC-06</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="120" x="217.8381" y="527.5185">Zapisz projekt gry</text></g><g id="elem_UC07"><ellipse cx="278.0036" cy="604.956" fill="#F1F1F1" rx="73.0036" ry="26.956" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="43" x="256.5036" y="599.5791">UC-07</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="87" x="234.5036" y="616.5185">Eksportuj grę</text></g><g id="elem_UC08"><ellipse cx="278.001" cy="693.956" fill="#F1F1F1" rx="122.501" ry="26.956" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="256.001" y="688.5791">UC-08</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="157" x="199.501" y="705.5185">Zagraj w otrzymaną grę</text></g><!--MD5=[1ebccb2ea15aadafdad77911ca469864]
+entity TG--><g id="elem_TG"><ellipse cx="49.5" cy="306" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M49.5,314 L49.5,341 M36.5,322 L62.5,322 M49.5,341 L36.5,356 M49.5,341 L62.5,356 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="78" x="10.5" y="371.0625">Twórca gier</text></g><!--MD5=[89d20bca45712fcec213432f4eca3a42]
+entity OG--><g id="elem_OG"><ellipse cx="49.5" cy="664" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M49.5,672 L49.5,699 M36.5,680 L62.5,680 M49.5,699 L36.5,714 M49.5,699 L62.5,714 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="87" x="6" y="729.0625">Odbiorca gry</text></g><!--MD5=[33c0991a8851763f97139b7ade4f6f84]
+entity OS--><g id="elem_OS"><ellipse cx="526" cy="522.5" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M526,530.5 L526,557.5 M513,538.5 L539,538.5 M526,557.5 L513,572.5 M526,557.5 L539,572.5 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="463" y="587.5625">System operacyjny</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="73" x="463" y="604.502">urządzenia</text></g><!--MD5=[f7f7eb6761eb4f1473e14185f316c435]
+link TG to UC01--><g id="link_TG_UC01"><path d="M53.58,297.17 C59.59,247.56 77.27,162.23 129,113 C145.41,97.38 167.11,87.28 188.82,80.76 " fill="none" id="TG-UC01" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[bff43b1f41ed1dc7c7d2dd5cb65c7172]
+link TG to UC02--><g id="link_TG_UC02"><path d="M63.98,297.41 C76.41,267.28 97.7,226.54 129,202 C146.61,188.19 168.48,178.71 189.96,172.2 " fill="none" id="TG-UC02" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[4bbff63913b50b72279885cc2cb00845]
+link TG to UC03--><g id="link_TG_UC03"><path d="M88.71,311.73 C101.24,304.43 115.43,296.81 129,291 C153.64,280.44 181.61,271.42 206.56,264.34 " fill="none" id="TG-UC03" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[cb09fd39dfa9c9df2f4da3ee49a19f0c]
+link TG to UC04--><g id="link_TG_UC04"><path d="M88.67,336 C107.07,336 130.3,336 154.09,336 " fill="none" id="TG-UC04" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[805bde6d6a3b82a8769cebf4c449be41]
+link TG to UC05--><g id="link_TG_UC05"><path d="M88.81,359.59 C101.34,366.73 115.51,374.2 129,380 C150.88,389.41 175.31,397.81 197.93,404.77 " fill="none" id="TG-UC05" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[66c83fbece7de4ccc8cd2aea8ba4dc75]
+link TG to UC06--><g id="link_TG_UC06"><path d="M63.83,374.51 C76.22,404.86 97.54,446.09 129,471 C147.74,485.84 171.34,495.8 194.15,502.48 " fill="none" id="TG-UC06" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[201c077d93cd37eb469f12451a962781]
+link TG to UC07--><g id="link_TG_UC07"><path d="M53.52,374.52 C59.48,424.23 77.1,510.23 129,560 C150.13,580.26 180.1,591.43 207.54,597.57 " fill="none" id="TG-UC07" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[d73b144db1e9eea18955a9c9ca49537b]
+link OG to UC08--><g id="link_OG_UC08"><path d="M93.1,694 C111.04,694 132.92,694 155.24,694 " fill="none" id="OG-UC08" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[3f69d7bb6838c3cb33b6e133cd38775c]
+link UC02 to OS--><g id="link_UC02_OS"><path d="M371.03,169.93 C391.68,176.49 411.91,186.57 427,202 C510.79,287.69 524.6,437.69 525.86,513.81 " fill="none" id="UC02-OS" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[3ee95c260d814164595b68bdf1df9012]
+link UC06 to OS--><g id="link_UC06_OS"><path d="M359.21,530.67 C392.86,536.83 431.39,543.88 462.83,549.63 " fill="none" id="UC06-OS" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[90a5cb5f05d2c68079418ece467afc49]
+link UC07 to OS--><g id="link_UC07_OS"><path d="M343.96,593.38 C380.68,586.81 426.37,578.64 462.65,572.15 " fill="none" id="UC07-OS" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[56331ccd5e4b2288b514d8180fe5c35f]
+link UC08 to OS--><g id="link_UC08_OS"><path d="M364.59,674.88 C385.74,668.32 407.82,659.82 427,649 C446.32,638.11 465.07,622.83 480.91,608.06 " fill="none" id="UC08-OS" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[282ba8cdb3b8cb9b2537a9589a18aef4]
+@startuml diagram-pu
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Twórca gier" as TG
+actor "Odbiorca gry" as OG
+actor "System operacyjny\nurządzenia" as OS
+
+rectangle "Modde" {
+  usecase "UC-01\nUtwórz projekt gry" as UC01
+  usecase "UC-02\nWczytaj projekt gry" as UC02
+  usecase "UC-03\nZbuduj scenę gry" as UC03
+  usecase "UC-04\nUłóż program z klocków" as UC04
+  usecase "UC-05\nUruchom grę w edytorze" as UC05
+  usecase "UC-06\nZapisz projekt gry" as UC06
+  usecase "UC-07\nEksportuj grę" as UC07
+  usecase "UC-08\nZagraj w otrzymaną grę" as UC08
+}
+
+TG - - UC01
+TG - - UC02
+TG - - UC03
+TG - - UC04
+TG - - UC05
+TG - - UC06
+TG - - UC07
+OG - - UC08
+
+UC02 - - OS
+UC06 - - OS
+UC07 - - OS
+UC08 - - OS
+@enduml
+
+PlantUML version 1.2022.12(Sun Oct 23 21:12:26 EEST 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>
