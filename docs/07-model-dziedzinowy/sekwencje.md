@@ -10,40 +10,41 @@ sequenceDiagram
     actor Tworca as Twórca gier
     participant Aplikacja as Aplikacja Modde
 
-    Tworca->>Aplikacja: uruchomGre()
-    Aplikacja->>Aplikacja: sprawdza program z klocków (FR-10)
+    Tworca ->> Aplikacja: uruchomGre() [FR-10]
 
-    alt błąd w programie z klocków (FR-13, NFR-06)
-        Aplikacja-->>Tworca: komunikat o błędzie ze wskazaniem klocka, w ciągu 2 sekund od uruchomienia gry (FR-13, NFR-06)
-        Note over Tworca,Aplikacja: Twórca gier wraca do programu z klocków, poprawia go i uruchamia grę ponownie
-    else program z klocków bez błędu
-        Aplikacja-->>Tworca: wyświetla uruchomioną grę z obiektami gry w scenie (FR-10)
-        Aplikacja-->>Tworca: wyświetla aktualną wartość zmiennej wybranej przez Twórcę gier (FR-14)
-        Tworca->>Aplikacja: dotknijEkran()
+    alt Błąd w programie z klocków [FR-13, NFR-06]
+        Aplikacja -->> Tworca: wyświetl komunikat o błędzie ze wskazaniem klocka w ciągu 2 s [FR-13, NFR-06]
+    else Program z klocków poprawny [FR-10, FR-14]
+        Aplikacja -->> Tworca: wyświetl uruchomioną grę w scenie oraz wartość zmiennej [FR-10, FR-14]
 
-        alt program z klocków bez przypisanego zdarzenia (BR-05)
-            Aplikacja->>Aplikacja: obiekt gry nie wykonuje programu z klocków (BR-05)
-            Note over Tworca,Aplikacja: Twórca gier przypisuje program z klocków do zdarzenia i uruchamia grę ponownie
-        else zdarzenie, do którego przypisano program z klocków
-            Aplikacja->>Aplikacja: obiekt gry wykonuje przypisany program z klocków (BR-05)
-
-            alt pętla, która się nie kończy (FR-12, NFR-03)
-                Aplikacja->>Aplikacja: przerywa wykonywanie programu z klocków, bez utraty projektu gry (FR-12)
-            end
+        opt Zdarzenie wywołane dotykiem przez Twórcę gier [BR-05]
+            Tworca ->> Aplikacja: dotknijEkranu() [BR-05]
         end
 
-        alt zatrzymanie przyciskiem „Stop” (FR-11, NFR-03)
-            Tworca->>Aplikacja: zatrzymajGre()
-            Aplikacja-->>Tworca: gra zatrzymana nie później niż 1 sekundę po naciśnięciu przycisku „Stop”, program z klocków bez zmian, 0 utraconych klocków (FR-11, NFR-03)
+        alt Program bez przypisanego zdarzenia [BR-05]
+            Aplikacja -->> Tworca: brak wykonania programu z klocków [BR-05]
+        else Pętla, która się nie kończy [FR-12, NFR-03]
+            Aplikacja ->> Aplikacja: przerwij wykonywanie programu w klatce bez utraty projektu gry [FR-12]
+            Aplikacja -->> Tworca: zatrzymaj pętlę i zachowaj program z klocków [FR-12, NFR-03]
+        else Wystąpiło przypisane zdarzenie [BR-05, FR-14]
+            Aplikacja ->> Aplikacja: wykonaj program z klocków dla obiektu gry [BR-05]
+            Aplikacja -->> Tworca: zaktualizuj scenę i wartość zmiennej [FR-10, FR-14]
+        end
+
+        alt Zatrzymanie gry przyciskiem „Stop” [FR-11, NFR-03]
+            Tworca ->> Aplikacja: zatrzymajGre() [FR-11]
+            Aplikacja -->> Tworca: zatrzymaj grę w ciągu 1 s i zachowaj program z klocków bez zmian [FR-11, NFR-03]
+        else Kontynuacja działania gry w edytorze [FR-10, FR-14]
+            Aplikacja -->> Tworca: kontynuuj wyświetlanie sceny i zmiennej [FR-10, FR-14]
         end
     end
 ```
 
-Operacje systemu z tego diagramu:
+### Operacje systemu
 
-- `uruchomGre()` — Twórca gier uruchamia grę bezpośrednio w edytorze, a Aplikacja Modde sprawdza program z klocków i wyświetla uruchomioną grę.
-- `dotknijEkran()` — Twórca gier dotyka ekranu w uruchomionej grze, co wywołuje zdarzenie „dotknięcie ekranu”.
-- `zatrzymajGre()` — Twórca gier zatrzymuje uruchomioną grę przyciskiem „Stop”, a Aplikacja Modde zachowuje program z klocków bez zmian.
+- `uruchomGre()` — Twórca gier uruchamia grę bezpośrednio w edytorze, aby sprawdzić działanie programu z klocków w scenie (FR-10).
+- `dotknijEkranu()` — Twórca gier wywołuje zdarzenie dotknięcia ekranu w uruchomionej grze, co uruchamia przypisany do niego program z klocków (BR-05).
+- `zatrzymajGre()` — Twórca gier zatrzymuje uruchomioną grę przyciskiem „Stop”, zachowując program z klocków bez utraty klocków (FR-11, NFR-03).
 
 ## UC-08 Zagraj w otrzymaną grę
 
