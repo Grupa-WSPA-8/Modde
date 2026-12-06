@@ -48,4 +48,33 @@ sequenceDiagram
 
 ## UC-08 Zagraj w otrzymaną grę
 
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Odbiorca as Odbiorca gry
+    participant Komunikator as Komunikator
+    participant Aplikacja as Aplikacja Modde
+
+    Komunikator -->> Odbiorca: dostarcz plik wyeksportowanej gry [BR-04]
+    Odbiorca ->> Komunikator: otworzWyeksportowanaGre() [FR-18, BR-04]
+    Komunikator ->> Aplikacja: otworzWyeksportowanaGre() [FR-18, BR-04]
+
+    alt Plik wyeksportowanej gry nie otwiera się [P-02 W-1, NFR-08]
+        Aplikacja -->> Odbiorca: wyświetl komunikat o błędzie otwarcia pliku [P-02 W-1, NFR-08]
+    else Plik wyeksportowanej gry poprawny [FR-18, BR-04, NFR-08]
+        Aplikacja -->> Odbiorca: uruchom wyeksportowaną grę w trybie odtwarzania [FR-18, BR-04]
+
+        opt Sterowanie dotykowe w uruchomionej grze [FR-19, NFR-01]
+            Odbiorca ->> Aplikacja: dotknijEkranu() [FR-19]
+            Aplikacja -->> Odbiorca: wyświetl reakcję obiektu gry w ciągu 100 ms [FR-19, NFR-01]
+        end
+
+        alt Próba zmiany programu z klocków [BR-01]
+            Odbiorca ->> Aplikacja: probujZmienicProgram() [BR-01]
+            Aplikacja -->> Odbiorca: zablokuj zmianę programu z klocków w trybie odtwarzania [BR-01]
+        else Kontynuacja rozgrywki w trybie odtwarzania [FR-18, BR-01]
+            Aplikacja -->> Odbiorca: kontynuuj działanie wyeksportowanej gry [FR-18, BR-01]
+        end
+    end
+
 Diagram powstanie w osobnej karcie.
