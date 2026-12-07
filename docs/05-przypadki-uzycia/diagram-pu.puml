@@ -15,6 +15,7 @@ rectangle "Modde" {
   usecase "UC-06\nZapisz projekt gry" as UC06
   usecase "UC-07\nEksportuj grę" as UC07
   usecase "UC-08\nZagraj w otrzymaną grę" as UC08
+  usecase "UC-09\nZremiksuj grę" as UC09
 }
 
 TG -- UC01
@@ -25,6 +26,9 @@ TG -- UC05
 TG -- UC06
 TG -- UC07
 OG -- UC08
+OG -- UC09
+
+UC09 ..> UC08 : <<extend>>
 
 UC02 -- OS
 UC06 -- OS
