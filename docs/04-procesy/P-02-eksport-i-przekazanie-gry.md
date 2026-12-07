@@ -58,21 +58,23 @@ flowchart TD
 
 | Krok | Tor | Typ zadania | Opis | Wymagania |
 |---|---|---|---|---|
-| P-02.1 | Twórca gier | użytkownika | Twórca gier wybiera eksport zapisanego projektu gry. | FR-17, US-08 |
-| P-02.2 | Silnik | usługi | Silnik tworzy plik wyeksportowanej gry na urządzeniu Twórcy gier. | FR-17, BR-04 |
+| P-02.1 | Twórca gier | użytkownika | Twórca gier wybiera eksport zapisanego projektu gry i może wpisać nieobowiązkowy podpis autora. | FR-17, FR-26, BR-08, US-08 |
+| P-02.2 | Silnik | usługi | Silnik tworzy plik wyeksportowanej gry na urządzeniu Twórcy gier i zapisuje w nim podpis autora, a przy remiksie także „na podstawie gry: …”. | FR-17, FR-27, BR-04 |
 | P-02.3 | Twórca gier | ręczne | Twórca gier przesyła plik wyeksportowanej gry Odbiorcy gry przez komunikator, poza Silnikiem. | BR-04, NFR-10, US-08 |
 | P-02.4 | Odbiorca gry | użytkownika | Odbiorca gry otwiera otrzymany plik wyeksportowanej gry na swoim telefonie. | FR-18, NFR-08, US-09 |
-| P-02.5 | Silnik | usługi | Silnik uruchamia wyeksportowaną grę bez możliwości zmiany programu z klocków. | FR-18, BR-01, BR-04 |
+| P-02.5 | Silnik | usługi | Silnik uruchamia wyeksportowaną grę bez możliwości zmiany programu z klocków. | FR-18, FR-24, BR-01, BR-04 |
 | P-02.6 | Odbiorca gry | użytkownika | Odbiorca gry steruje grą przez sterowanie dotykowe. | FR-19 |
 | P-02.7 | Silnik | usługi | Silnik pokazuje reakcję obiektu gry na dotknięcie ekranu oraz aktualny wynik. | FR-19, FR-14, NFR-01 |
+| P-02.8 | Odbiorca gry | użytkownika | Odbiorca gry wstrzymuje grę i ogląda program z klocków. | FR-24, BR-01 |
 
 ## Wyjątki i ścieżki alternatywne
 
 | ID | Przy kroku | Sytuacja | Co się dzieje | Wymagania |
 |---|---|---|---|---|
-| W-1 | P-02.4 | Plik wyeksportowanej gry nie otwiera się na innym telefonie. | Gra nie zostaje uruchomiona. Dalsze działanie Odbiorcy gry i Twórcy gier jest do ustalenia (zob. Q-13). | NFR-08; brak — pytanie do klienta (Q-13) |
+| W-1 | P-02.4 | Plik wyeksportowanej gry nie otwiera się na innym telefonie. | Gra nie zostaje uruchomiona. | NFR-08 (Q-13 zamknięte w CR-01) |
 | W-2 | P-02.1 | Twórca gier eksportuje grę, w której program z klocków zawiera błąd. | Nie wiadomo, czy Silnik pozwala na eksport takiej gry (zob. Q-12). | brak — pytanie do klienta (Q-12) |
-| W-3 | P-02.5 | Odbiorca gry próbuje zmienić program z klocków otrzymanej gry. | Silnik nie pozwala na zmianę i gra pozostaje taka, jaką przygotował Twórca gier. | BR-01, US-09 |
+| W-3 | P-02.5 | Odbiorca gry próbuje zmienić program z klocków otrzymanej gry. | Silnik nie pozwala na zmianę oryginału; Odbiorca gry może po wstrzymaniu podejrzeć program z klocków i utworzyć remiks, a gra pozostaje taka, jaką przygotował Twórca gier. | BR-01, FR-24, FR-25, US-09 |
+| W-4 | P-02.5 | Plik wyeksportowany przed zmianą CR-01. | Gra otwiera się bez podglądu programu z klocków i bez podpisu autora. | CR-01, ADR-004 |
 
 ## Zmiany względem AS-IS
 
@@ -87,4 +89,4 @@ flowchart TD
 | Nr | Pytanie | Powiązanie |
 |---|---|---|
 | Q-12 | Co powinno się stać, gdy uczeń próbuje przekazać dalej grę, w której program zawiera błąd? (US-08) | W-2, P-02.1 |
-| Q-13 | Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia? (US-09) | W-1, P-02.4 |
+| Q-13 | Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia? (US-09) Zamknięte (CR-01: do grania edytor Modde nie jest potrzebny, do remiksu jest potrzebny). | W-1, P-02.4 |
