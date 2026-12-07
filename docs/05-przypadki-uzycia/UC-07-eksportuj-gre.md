@@ -4,8 +4,8 @@
 |---|---|
 | Aktor główny | Twórca gier |
 | Aktorzy pomocniczy | System operacyjny urządzenia |
-| Wymagania | FR-17, NFR-08, NFR-10 |
-| Historyjki / proces | US-08; P-02.1–P-02.3 |
+| Wymagania | FR-17, FR-26, FR-27, NFR-08, NFR-10, BR-08 |
+| Historyjki / proces | US-08, US-13; P-02.1–P-02.3 |
 | Warunki początkowe | Twórca gier ma zapisany projekt gry na urządzeniu. |
 | Wyzwalacz | Twórca gier chce przekazać grę innej osobie. |
 
@@ -20,6 +20,8 @@
 ## Scenariusze alternatywne
 
 - **1a. Twórca gier rezygnuje z eksportu:** Twórca gier anuluje eksport przed krokiem 2. Plik wyeksportowanej gry nie powstaje, a projekt gry pozostaje bez zmian.
+- **1b. Twórca gier wpisuje podpis autora:** Twórca gier wpisuje nieobowiązkowy podpis autora, np. imię lub numer z dziennika, przed utworzeniem pliku wyeksportowanej gry. Podpis jest zapisany tylko w pliku wyeksportowanej gry (FR-26, BR-08); scenariusz przechodzi do kroku 2.
+- **1c. Twórca gier eksportuje remiks:** Twórca gier otwiera projekt gry utworzony jako remiks (UC-09) i wybiera eksport gry. Plik wyeksportowanej gry zawiera podpis nowego autora i dopisek „na podstawie gry: …” z podpisem autora oryginału (FR-27); scenariusz przechodzi do kroku 2.
 
 ## Wyjątki
 

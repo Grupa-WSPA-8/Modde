@@ -22,8 +22,9 @@ Komunikatora nie ma na diagramie przypadków użycia, bo Modde nie wymienia z ni
 | UC-04 | Ułóż program z klocków | Twórca gier | — | FR-01–FR-07, BR-02, BR-05 | Must | [UC-04-uloz-program-z-klockow.md](UC-04-uloz-program-z-klockow.md) |
 | UC-05 | Uruchom grę w edytorze | Twórca gier | — | FR-10–FR-14, NFR-03, BR-05 | Must | [UC-05-uruchom-gre-w-edytorze.md](UC-05-uruchom-gre-w-edytorze.md) |
 | UC-06 | Zapisz projekt gry | Twórca gier | System operacyjny urządzenia | FR-15, BR-03 | Must | nie piszemy: przebieg opisują kroki P-01.12 i P-01.13, a reakcja na użytą już nazwę czeka na odpowiedź klienta (Q-11) |
-| UC-07 | Eksportuj grę | Twórca gier | System operacyjny urządzenia | FR-17, BR-04 | Must | [UC-07-eksportuj-gre.md](UC-07-eksportuj-gre.md) |
-| UC-08 | Zagraj w otrzymaną grę | Odbiorca gry | System operacyjny urządzenia | FR-18, FR-19, BR-01, BR-04, NFR-08 | Must | [UC-08-zagraj-w-otrzymana-gre.md](UC-08-zagraj-w-otrzymana-gre.md) |
+| UC-07 | Eksportuj grę | Twórca gier | System operacyjny urządzenia | FR-17, FR-26, FR-27, BR-04, BR-08 | Must | [UC-07-eksportuj-gre.md](UC-07-eksportuj-gre.md) |
+| UC-08 | Zagraj w otrzymaną grę | Odbiorca gry | System operacyjny urządzenia | FR-18, FR-19, FR-24, BR-01, BR-04, NFR-08 | Must | [UC-08-zagraj-w-otrzymana-gre.md](UC-08-zagraj-w-otrzymana-gre.md) |
+| UC-09 | Zremiksuj grę | Odbiorca gry | System operacyjny urządzenia | FR-24, FR-25, FR-27, BR-07 | Should | [UC-09-zremiksuj-gre.md](UC-09-zremiksuj-gre.md) |
 
 Priorytet przypadku użycia to najwyższy priorytet jego wymagań funkcjonalnych w 03-wymagania.md.
 
