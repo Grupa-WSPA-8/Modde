@@ -44,22 +44,22 @@
 | `docs/03-wymagania.md` | `Q-13` — zamknięcie pytania otwartego po odpowiedzi klienta („do grania nie, do remiksu tak — wymagany jest edytor Modde”) | zmiana | Temirlan |
 | `docs/02-slownik.md` | Nowe terminy `Remiks` oraz `Podpis autora` (definicje, synonimy, przykłady, powiązania); aktualizacja powiązań w terminach `Wyeksportowana gra` i `Odbiorca gry` | nowy | Daryna M. |
 | `docs/04-procesy/P-02-eksport-i-przekazanie-gry.md` | Kroki `P-02.1`, `P-02.2`, `P-02.5`, wyjątek `W-3` oraz `Q-13` — uwzględnienie dobrowolnego podpisu autora przy eksporcie, zapisu odwołania do oryginału, wstrzymania gry w celu podglądu programu z klocków oraz przejścia do edytora w celu utworzenia remiksu | zmiana | Temirlan |
-| `docs/05-przypadki-uzycia/UC-07-eksportuj-gre.md` | Wpisanie nieobowiązkowego podpisu autora przy eksporcie (`FR-26`, `BR-08`) i eksport remiksu z dopiskiem „na podstawie gry: …” (`FR-27`) | zmiana | Daryna K. |
 | `docs/05-przypadki-uzycia/UC-08-zagraj-w-otrzymana-gre.md` | Scenariusz główny, scenariusze alternatywne, wyjątek `W2`, reguła `BR-01` oraz `Q-13` — dodanie wstrzymania gry i podglądu programu z klocków, obsługa plików wyeksportowanych przed zmianą (bez podpisu i podglądu) oraz przekierowanie do utworzenia remiksu | zmiana | Temirlan |
-| `docs/05-przypadki-uzycia/UC-09-zremiksuj-gre.md` | Nowy przypadek użycia `UC-09: Zremiksuj grę` — otwarcie wyeksportowanej gry w edytorze jako nowej kopii projektu gry z zachowaniem odwołania do autora oryginału, bez naruszania pliku źródłowego | nowy | Daryna K. |
-| `docs/05-przypadki-uzycia/README.md` | Sekcja aktorów, tabela przypadków użycia (dopisanie `UC-09`) oraz mapowanie historyjek `US-11`–`US-13` | zmiana | Daryna K. |
-| `docs/05-przypadki-uzycia/diagram-pu.puml` i `diagram-pu.svg` | Diagram przypadków użycia — dodanie przypadku użycia `UC-09: Zremiksuj grę` i relacji z aktorem | zmiana | Daryna K. |
-| `docs/07-model-dziedzinowy/` (`klasy.md`, `stany.md`, `sekwencje.md`, `operacje.md`) | Klasy (atrybuty podpisu autora i odwołania do gry źródłowej w klasie `Wyeksportowana gra`), diagram stanów (dodanie stanu `Wstrzymana` dla uruchomionej gry), diagramy sekwencji oraz operacje (podgląd klocków, utworzenie remiksu) | zmiana | Daryna K. (klasy), Daryna M. (stany i sekwencje), Bekzhigit (operacje) |
+| `docs/05-przypadki-uzycia/UC-09-zremiksuj-gre.md` | Nowy przypadek użycia `UC-09: Zremiksuj grę` — otwarcie wyeksportowanej gry w edytorze jako nowej kopii projektu gry z zachowaniem odwołania do autora oryginału, bez naruszania pliku źródłowego | nowy | Temirlan |
+| `docs/05-przypadki-uzycia/README.md` | Sekcja aktorów, tabela przypadków użycia (dopisanie `UC-09`) oraz mapowanie historyjek `US-11`–`US-13` | zmiana | Temirlan |
+| `docs/05-przypadki-uzycia/diagram-pu.puml` i `diagram-pu.svg` | Diagram przypadków użycia — dodanie przypadku użycia `UC-09: Zremiksuj grę` i relacji z aktorem | zmiana | Temirlan |
+| `docs/07-model-dziedzinowy.md` | Klasy (atrybuty podpisu autora i odwołania do gry źródłowej w klasie `Wyeksportowana gra`), diagram stanów (dodanie stanu `Wstrzymana` dla uruchomionej gry), diagramy sekwencji oraz operacje (podgląd klocków, utworzenie remiksu) | zmiana | Bekzhigit |
 | `docs/06-architektura/kontenery.md` | Kontenery `Aplikacja Modde` i `Pliki projektu gry` — rozszerzenie trybu odtwarzania o wstrzymanie gry i podgląd programu z klocków tylko do odczytu, akcję utworzenia kopii projektu gry w edytorze oraz zgodność wsteczną plików sprzed zmiany | zmiana | Arsenii |
-| `contract/` | Specyfikacja formatu pliku wyeksportowanej gry — dodanie opcjonalnych pól podpisu autora i odwołania „na podstawie gry: …”, aktualizacja wersji formatu oraz reguły odczytu plików wcześniejszych wersji | przyszły (zajęcia 12) | Arsenii (zmiany w `contract/` najpierw omawiamy na czacie, zob. `TEAM.md`) |
+| `contract/` | Specyfikacja formatu pliku wyeksportowanej gry — dodanie opcjonalnych pól podpisu autora i odwołania „na podstawie gry: …”, aktualizacja wersji formatu oraz reguły odczytu plików wcześniejszych wersji | zmiana | Arsenii |
 | `docs/adr/ADR-004` | Nowy rekord decyzji architektonicznej `ADR-004` — struktura metadanych podpisu autora i pochodzenia remiksu w pliku wyeksportowanej gry oraz kompatybilność wsteczna plików wyeksportowanych przed zmianą | nowy | Arsenii |
 | `docs/13-ryzyka.md` | Rejestr ryzyk — zamknięcie ryzyka `R-07` po odpowiedzi na `Q-13` oraz przegląd wpływu zmiany formatu pliku na ryzyka `R-03` i `R-09` | zmiana | Temirlan |
-| `docs/macierz-sledzenia.md` | Aktualizacja powiązań dla `BR-01`, `FR-17`, `FR-18`, `UC-07`, `UC-08` oraz dodanie wierszy dla `FR-24`–`FR-27`, `BR-07`–`BR-08`, `US-11`–`US-13` i `UC-09` | zmiana | Arsenii |
-| `CHANGELOG.md` | Wpis dokumentujący zarejestrowanie i przyjęcie zmiany wymagań `CR-01` wraz z zakresem zmienianych artefaktów | nowy | Bekzhigit |
+| `docs/macierz-sledzenia.md` | Aktualizacja powiązań dla `BR-01`, `FR-17`, `FR-18`, `UC-07`, `UC-08` oraz dodanie wierszy dla `FR-24`–`FR-27`, `BR-07`–`BR-08`, `US-11`–`US-13` i `UC-09` | zmiana | Daryna K. |
+| `CHANGELOG.md` | Wpis dokumentujący zarejestrowanie i przyjęcie zmiany wymagań `CR-01` wraz z zakresem zmienianych artefaktów | zmiana | Arsenii |
 | `docs/09-interfejs.md` | Widok trybu odtwarzania (przycisk wstrzymania gry, podgląd programu z klocków, przycisk remiksu) oraz pole podpisu autora w widoku eksportu | przyszły | Daryna K. |
 | `docs/11-plan-testow.md` | Przypadki testowe akceptacyjne i regresyjne dla podglądu klocków po wstrzymaniu gry, tworzenia i ponownego eksportu remiksu, podpisu autora oraz otwierania plików sprzed zmiany | przyszły | Daryna M. |
 
-**Szacowany koszt:** 17 artefaktów (14 artefaktów bieżących do utworzenia lub aktualizacji w dokumentacji oraz 3 artefakty przyszłe: `contract/`, `docs/09-interfejs.md` i `docs/11-plan-testow.md`).
+**Szacowany koszt:** 16 artefaktów (14 artefaktów bieżących do utworzenia lub aktualizacji w dokumentacji i kontrakcie formatu pliku oraz 2 artefakty przyszłe: `docs/09-interfejs.md` i `docs/11-plan-testow.md`).
+
 ## Decyzja
 
 **Decyzja: przyjęta po negocjacji**
