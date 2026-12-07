@@ -13,7 +13,7 @@ Wersja: 0.3 (po wywiadzie 1)
 | Zmienna | Nazwana wartość zapamiętana w grze, którą twórca może odczytywać i zmieniać, np. wynik, liczba żyć czy prędkość. | — | ustawienie projektu | Zmienna „wynik” rośnie o 1 po zebraniu monety. | Obiekt gry, Warunek | wywiad-1, pytanie 7 |
 | Warunek | Klocek, który wykonuje wskazane klocki tylko wtedy, gdy sprawdzane pytanie ma odpowiedź twierdzącą, np. „czy wynik jest większy niż 10?”. | „jeśli” | pętla | Jeśli liczba żyć wynosi 0, gra pokazuje koniec gry. | Zmienna, Kolizja, Pętla | wywiad-1, pytanie 7 |
 | Twórca gier | Osoba, która w Modde układa program z klocków, testuje go i eksportuje własną grę. | — | Odbiorca gry | Uczeń układa klocki tak, aby postać poruszała się po dotknięciu ekranu. | Odbiorca gry, Projekt gry, Program z klocków | karta projektu |
-| Odbiorca gry | Osoba, która otrzymuje gotową grę od twórcy i uruchamia ją na swoim telefonie, bez możliwości jej zmieniania. | gracz | Twórca gier | Kolega ucznia otwiera wysłany plik i gra. | Twórca gier, Wyeksportowana gra | wywiad-1, pytanie 16 |
+| Odbiorca gry | Osoba, która otrzymuje gotową grę od twórcy i uruchamia ją na swoim telefonie, bez możliwości jej zmieniania. | gracz | Twórca gier | Kolega ucznia otwiera wysłany plik i gra. | Twórca gier, Wyeksportowana gra, Remiks | wywiad-1, pytanie 16 |
 
 ## Terminy: Bekzhigit
 
@@ -30,7 +30,9 @@ Wersja: 0.3 (po wywiadzie 1)
 | Scena | Obszar roboczy lub ekran w grze, na którym umieszczane są obiekty gry (tła, postacie) i na którym toczy się rozgrywka. | plansza, poziom | ekranem edytora | Twórca tworzy nową scenę „Las”, na której ustawia drzewa i przeciwników. | Obiekt gry, Silnik, Wyeksportowana gra | karta projektu |
 | Klatka | Pojedynczy krok odświeżania gry w czasie (np. jedna z 60 klatek na sekundę), w którym silnik przelicza logikę (ruch, kolizje) i rysuje nowy obraz na ekranie. | frame, krok | klatką animacji konkretnej postaci | Zdarzenie „w każdej klatce” sprawia, że postać gracza przesuwa się stale o 1 piksel w prawo. | Zdarzenie, Silnik | założenie zespołu, do potwierdzenia |
 | Sterowanie dotykowe | Sposób interakcji z grą za pomocą dotykania ekranu telefonu (np. tapnięcie, przesunięcie palcem), wywołujący określone zdarzenia. | obsługa dotyku | sterowaniem myszką lub klawiaturą | Gracz dotyka lewej strony ekranu, co powoduje ruch obiektu w lewo. | Zdarzenie, Obiekt gry, Odbiorca gry | wywiad-1, pytanie 16 |
-| Wyeksportowana gra | Gotowy plik zawierający cały projekt gry, który można zapisać, udostępnić innej osobie i uruchomić na innym urządzeniu. | gotowy projekt, plik gry | natywną aplikacją (np. .apk ze sklepu) | Twórca kończy projekt, generuje wyeksportowaną grę i wysyła koledze do przetestowania. | Odbiorca gry, Twórca gier, Projekt gry | wywiad-1, pytanie 13 |
+| Wyeksportowana gra | Gotowy plik zawierający cały projekt gry, który można zapisać, udostępnić innej osobie i uruchomić na innym urządzeniu. | gotowy projekt, plik gry | natywną aplikacją (np. .apk ze sklepu) | Twórca kończy projekt, generuje wyeksportowaną grę i wysyła koledze do przetestowania. | Odbiorca gry, Twórca gier, Projekt gry, Remiks, Podpis autora | wywiad-1, pytanie 13 |
+| Remiks | Nowy projekt gry utworzony w edytorze jako kopia wyeksportowanej gry, który można zmieniać bez zmiany oryginału. | własna wersja gry | Wyeksportowana gra (oryginał, który pozostaje bez zmian) | Odbiorca gry wstrzymuje grę „Las”, tworzy remiks i dodaje w nim drugą monetę, a plik od kolegi się nie zmienia. | Projekt gry, Wyeksportowana gra, Odbiorca gry, Podpis autora | CR-01 |
+| Podpis autora | Nieobowiązkowy tekst, który Twórca gier sam wpisuje przy eksporcie, np. imię, ksywkę lub numer z dziennika; jest zapisany tylko w pliku wyeksportowanej gry. | podpis | kontem użytkownika (Modde nie ma kont, BR-03) | Uczeń wpisuje przy eksporcie „Ola, 7b”, a w remiksie tej gry pojawia się „na podstawie gry: Las, Ola, 7b”. | Wyeksportowana gra, Twórca gier, Remiks | CR-01 |
 
 ## Terminy: Temirlan
 

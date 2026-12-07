@@ -54,6 +54,10 @@
 | FR-21 | System umożliwia Twórcy gier korzystanie z edytora i uruchamianie gier także na komputerze, w tej samej aplikacji.                                      | karta projektu, N-10 | Should    | do rozdzielenia? |
 | FR-22 | System umożliwia Twórcy gier utworzenie nowego projektu gry z pustą sceną. | N-03 | Must | BR-03; walkthrough P-01.1 |
 | FR-23 | System wyświetla Twórcy gier komunikat, gdy zapisany projekt gry nie daje się wczytać. | N-10, N-11 | Should | FR-16; walkthrough P-03.6 |
+| FR-24 | System umożliwia Odbiorcy gry podgląd programu z klocków wyeksportowanej gry po jej wstrzymaniu, bez możliwości zmiany programu z klocków. | N-01, N-05, CR-01 | Should | BR-01; wstrzymanie i powrót do gry w US-11 |
+| FR-25 | System umożliwia Odbiorcy gry, który ma edytor Modde, utworzenie remiksu: nowego projektu gry, który jest kopią wyeksportowanej gry i który można zmieniać. | N-01, N-05, CR-01 | Should | BR-07 |
+| FR-26 | System umożliwia Twórcy gier wpisanie przy eksporcie nieobowiązkowego podpisu autora, zapisywanego tylko w pliku wyeksportowanej gry. | N-01, N-05, CR-01 | Should | BR-08, BR-06, NFR-10 |
+| FR-27 | System dopisuje przy eksporcie remiksu „na podstawie gry: …” z podpisem autora oryginału. | N-01, N-05, CR-01 | Should | FR-25, FR-26 |
 
 ## Wymagania niefunkcjonalne (NFR): Daryna K.
 
@@ -275,6 +279,71 @@ Kryteria akceptacji:
   - **Given** Twórca gier nie ma konta użytkownika i nie jest zalogowany,
   - **When** Twórca gier tworzy nowy projekt gry,
   - **Then** nowy projekt gry zostaje utworzony bez prośby o założenie konta lub zalogowanie (BR-03).
+
+#### US-11: Podgląd programu z klocków otrzymanej gry
+Wymagania: FR-24, BR-01 · Priorytet: Should
+
+**Jako** Odbiorca gry **chcę** po wstrzymaniu otrzymanej gry podejrzeć jej program z klocków, **aby** zobaczyć, jak Twórca gier zbudował zasady gry.
+
+Kryteria akceptacji:
+- **Scenariusz 1: Wstrzymanie gry i podgląd programu z klocków**
+  - **Given** Odbiorca gry uruchomił otrzymaną wyeksportowaną grę „Las”,
+  - **When** Odbiorca gry wstrzymuje grę,
+  - **Then** gra „Las” zostaje wstrzymana, a Odbiorca gry widzi jej program z klocków (FR-24).
+- **Scenariusz 2: Podgląd bez możliwości zmiany**
+  - **Given** Odbiorca gry ogląda program z klocków wstrzymanej gry „Las”,
+  - **When** Odbiorca gry próbuje przesunąć lub usunąć klocek,
+  - **Then** system nie pozwala na zmianę, a plik wyeksportowanej gry „Las” pozostaje bez zmian (BR-01).
+- **Scenariusz 3: Powrót do gry**
+  - **Given** gra „Las” jest wstrzymana, a Odbiorca gry ogląda jej program z klocków,
+  - **When** Odbiorca gry wraca do gry,
+  - **Then** gra „Las” działa dalej od miejsca, w którym została wstrzymana.
+- **Scenariusz 4: Gra wyeksportowana przed zmianą CR-01**
+  - **Given** Odbiorca gry otrzymał plik wyeksportowanej gry „Las” utworzony w wersji Modde sprzed zmiany CR-01,
+  - **When** Odbiorca gry otwiera ten plik,
+  - **Then** gra „Las” uruchamia się, ale podgląd programu z klocków jest niedostępny.
+
+#### US-12: Utworzenie remiksu otrzymanej gry
+Wymagania: FR-25, BR-07 · Priorytet: Should
+
+**Jako** Odbiorca gry **chcę** utworzyć remiks otrzymanej gry, **aby** zmienić ją po swojemu bez zmiany gry kolegi.
+
+Kryteria akceptacji:
+- **Scenariusz 1: Utworzenie remiksu**
+  - **Given** Odbiorca gry ma edytor Modde i ogląda program z klocków wstrzymanej gry „Las”,
+  - **When** Odbiorca gry tworzy remiks,
+  - **Then** w edytorze otwiera się nowy projekt gry z tym samym programem z klocków, który można zmieniać (FR-25).
+- **Scenariusz 2: Oryginał bez zmian**
+  - **Given** Odbiorca gry utworzył remiks gry „Las” i zmienił w nim 3 klocki,
+  - **When** Odbiorca gry ponownie otwiera otrzymany plik wyeksportowanej gry „Las”,
+  - **Then** gra „Las” działa tak samo jak przed utworzeniem remiksu, czyli 0 zmienionych klocków w oryginale (BR-07).
+- **Scenariusz 3: Gra wyeksportowana przed zmianą CR-01**
+  - **Given** Odbiorca gry otrzymał plik wyeksportowanej gry „Las” utworzony w wersji Modde sprzed zmiany CR-01,
+  - **When** Odbiorca gry otwiera ten plik,
+  - **Then** gra „Las” uruchamia się, ale utworzenie remiksu jest niedostępne.
+
+#### US-13: Podpis autora przy eksporcie gry
+Wymagania: FR-26, FR-27, BR-08 · Priorytet: Should
+
+**Jako** Twórca gier **chcę** przy eksporcie podpisać swoją grę, **aby** nauczyciel i koledzy wiedzieli, kto ją zrobił, a przy remiksie także, na podstawie czyjej gry powstał.
+
+Kryteria akceptacji:
+- **Scenariusz 1: Eksport z podpisem autora**
+  - **Given** Twórca gier eksportuje projekt gry „Las”,
+  - **When** Twórca gier wpisuje podpis autora „Ola, 7b” i kończy eksport,
+  - **Then** plik wyeksportowanej gry „Las” zawiera podpis autora „Ola, 7b” (FR-26).
+- **Scenariusz 2: Eksport bez podpisu autora**
+  - **Given** Twórca gier eksportuje projekt gry „Las”,
+  - **When** Twórca gier zostawia podpis autora pusty i kończy eksport,
+  - **Then** plik wyeksportowanej gry „Las” powstaje bez podpisu autora (BR-08).
+- **Scenariusz 3: Podpis autora tylko w pliku**
+  - **Given** Twórca gier wpisał podpis autora „Ola, 7b” przy eksporcie gry „Las”,
+  - **When** eksport się kończy,
+  - **Then** podpis autora jest zapisany tylko w pliku wyeksportowanej gry i nie jest wysyłany poza urządzenie (BR-08, BR-06).
+- **Scenariusz 4: Eksport remiksu**
+  - **Given** Twórca gier ma remiks gry „Las”, której podpis autora to „Ola, 7b”,
+  - **When** Twórca gier wpisuje podpis autora „Kuba” i kończy eksport remiksu,
+  - **Then** plik wyeksportowanej gry zawiera podpis autora „Kuba” i dopisek „na podstawie gry: Las, Ola, 7b” (FR-27).
 
 ## Pytania otwarte: Temirlan
 
