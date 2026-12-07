@@ -13,15 +13,15 @@
 | karta projektu | FR-07 Sprawdzenie kolizji obiektów gry | — (Should, bez historyjki) | Should | — (brak kroku, do sprawdzenia) | UC-04 | ObiektGry, Klocek, Zdarzenie |
 | N-03 | FR-08 Umieszczenie obiektu gry w scenie | US-04 | Must | P-01.2 | UC-03 | Scena, ObiektGry |
 | karta projektu | FR-09 Wybór grafiki z biblioteki grafik | — (Should, bez historyjki) | Should | P-01.3 | UC-03 | ObiektGry, Scena |
-| N-01, N-05 | FR-10 Uruchomienie gry w edytorze | US-05 | Must | P-01.6, P-01.7, P-01.9 | UC-05 | ProjektGry, UruchomionaGra: stan początkowy → Uruchomiona, Zatrzymana → Uruchomiona |
+| N-01, N-05 | FR-10 Uruchomienie gry w edytorze | US-05 | Must | P-01.6, P-01.7, P-01.9 | UC-05 | ProjektGry, UruchomionaGra: Uruchomiona, Zatrzymana → Uruchomiona |
 | N-04 | FR-11 Zatrzymanie gry przyciskiem „Stop” | US-06 | Must | P-01.10, P-01.11 | UC-05 | UruchomionaGra: Uruchomiona → Zatrzymana |
-| N-04 | FR-12 Przerwanie programu z nieskończoną pętlą | — (Could, bez historyjki) | Could | — (brak kroku, tylko wyjątek W-02 w P-01, do sprawdzenia) | UC-05 | ProgramZKlockow, UruchomionaGra: Uruchomiona (przejście wewnętrzne) |
-| N-08 | FR-13 Komunikat o błędzie w programie z klocków | — (Should, bez historyjki) | Should | P-01.7 | UC-05 | ProgramZKlockow, Klocek, UruchomionaGra: Uruchomiona (przejście wewnętrzne) |
+| N-04 | FR-12 Przerwanie programu z nieskończoną pętlą | — (Could, bez historyjki) | Could | — (brak kroku, tylko wyjątek W-02 w P-01, do sprawdzenia) | UC-05 | ProgramZKlockow, UruchomionaGra: Uruchomiona |
+| N-08 | FR-13 Komunikat o błędzie w programie z klocków | — (Should, bez historyjki) | Should | P-01.7 | UC-05 | ProgramZKlockow, Klocek, UruchomionaGra: Uruchomiona |
 | N-05, N-12 | FR-14 Podgląd wartości zmiennej w trakcie gry | — (Should, bez historyjki) | Should | P-01.7, P-02.7 | UC-05 | Zmienna, UruchomionaGra: Uruchomiona |
 | karta projektu, N-10 | FR-15 Zapis projektu gry | US-07 | Must | P-01.12, P-01.13, P-03.2, P-03.3, P-03.8 | UC-06 | ProjektGry |
 | karta projektu, N-10 | FR-16 Wczytanie projektu gry | — (Should, bez historyjki) | Should | P-01.1, P-03.5, P-03.6 | UC-02 | ProjektGry |
 | N-11 | FR-17 Eksport gry do pliku | US-08 | Must | P-02.1, P-02.2 | UC-07 | ProjektGry, WyeksportowanaGra |
-| N-11 | FR-18 Uruchomienie wyeksportowanej gry przez Odbiorcę gry | US-09 | Must | P-02.4, P-02.5 | UC-08 | WyeksportowanaGra, UruchomionaGra: stan początkowy → Uruchomiona |
+| N-11 | FR-18 Uruchomienie wyeksportowanej gry przez Odbiorcę gry | US-09 | Must | P-02.4, P-02.5 | UC-08 | WyeksportowanaGra, UruchomionaGra: Uruchomiona |
 | N-12 | FR-19 Sterowanie obiektem gry dotykiem | — (Should, bez historyjki) | Should | P-02.6, P-02.7 | UC-08 | ObiektGry, Zdarzenie, UruchomionaGra: Uruchomiona |
 | karta projektu | FR-20 Otwarcie przykładowego projektu gry | — (Could, bez historyjki) | Could | P-01.1 | UC-01 | ProjektGry |
 | karta projektu, N-10 | FR-21 Działanie aplikacji także na komputerze | — (Should, bez historyjki) | Should | P-03.1 | — (cecha całej aplikacji) | — |
@@ -36,7 +36,7 @@
 | N-04 | NFR-03 Zatrzymanie gry w czasie do 1 s | US-06 | Must | P-01.10, P-01.11 | UC-05 | UruchomionaGra: Uruchomiona → Zatrzymana |
 | N-03 | NFR-04 Pierwszy projekt ucznia w ciągu 60 minut | — (NFR: sprawdzane testem) | Must | — (wymaganie przekrojowe) | — (cecha całej aplikacji) | — |
 | N-07, N-04 | NFR-05 Obszar dotyku elementów co najmniej 9 × 9 mm | — (NFR: sprawdzane testem) | Should | P-03.7 | — (cecha całej aplikacji) | — |
-| N-08 | NFR-06 Zrozumiały komunikat o błędzie w ciągu 2 s | — (NFR: sprawdzane testem) | Should | — (brak kroku, tylko wyjątek W-01 w P-01, do sprawdzenia) | UC-05 | Klocek, UruchomionaGra: Uruchomiona (przejście wewnętrzne) |
+| N-08 | NFR-06 Zrozumiały komunikat o błędzie w ciągu 2 s | — (NFR: sprawdzane testem) | Should | — (brak kroku, tylko wyjątek W-01 w P-01, do sprawdzenia) | UC-05 | Klocek, UruchomionaGra: Uruchomiona |
 | N-07 | NFR-07 Edytor mieści się na ekranach 5,0–6,7 cala | — (NFR: sprawdzane testem) | Should | P-03.6 | — (cecha całej aplikacji) | — |
 | N-11, karta projektu | NFR-08 Wyeksportowana gra otwiera się na innym telefonie | US-09 | Must | P-02.4 | UC-08 | WyeksportowanaGra |
 | N-06, karta projektu | NFR-09 Uruchomienie na komputerze bez instalacji | — (NFR: sprawdzane testem) | Should | P-03.1 | — (cecha całej aplikacji) | — |
