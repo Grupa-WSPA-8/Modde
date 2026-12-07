@@ -36,4 +36,84 @@
 
 ## Diagram klas
 
-Diagram klas powstanie w osobnej karcie.
+```mermaid
+classDiagram
+    direction LR
+
+    class ProjektGry {
+        nazwa : Tekst
+        ustawienia : Tekst
+    }
+    class Scena {
+        tło : Obraz
+    }
+    class ObiektGry {
+        grafikaObiektu : Obraz
+        położenieX : Liczba
+        położenieY : Liczba
+    }
+    class Zmienna {
+        nazwa : Tekst
+        wartość : Liczba
+    }
+    class Zdarzenie {
+        rodzaj : RodzajZdarzenia
+    }
+    class ProgramZKlockow
+    class Klocek {
+        rodzaj : RodzajKlocka
+        parametry : Tekst
+    }
+    class WyeksportowanaGra {
+        tylkoDoOdczytu : Tak lub nie
+        podpisAutora : Tekst [0..1]
+        naPodstawieGry : Tekst [0..1]
+    }
+    class UruchomionaGra {
+        stan : StanGry
+    }
+
+    class RodzajZdarzenia {
+        <<enumeration>>
+        początekGry
+        każdaKlatka
+        dotknięcieEkranu
+        kolizja
+        upływCzasu
+    }
+    class RodzajKlocka {
+        <<enumeration>>
+        zmianaZmiennej
+        zmianaPołożenia
+        sprawdzenieKolizji
+        warunek
+        pętla
+    }
+    class StanGry {
+        <<enumeration>>
+        Uruchomiona
+        Zatrzymana
+        Wstrzymana
+    }
+
+    ProjektGry "1" *-- "1..*" Scena : składa się z
+    Scena "1" *-- "0..*" ObiektGry : zawiera
+    ObiektGry "1" --> "0..*" Zmienna : ma własne
+    ObiektGry "1" --> "0..*" Zdarzenie : reaguje na
+    Zdarzenie "1" --> "1" ProgramZKlockow : ma przypisany
+    ProgramZKlockow "1" *-- "0..*" Klocek : składa się z
+    WyeksportowanaGra "0..*" --> "1" ProjektGry : powstaje przy eksporcie z
+    ProjektGry "0..*" --> "0..1" WyeksportowanaGra : powstał z
+    UruchomionaGra "0..*" --> "0..1" ProjektGry : uruchomiona z edytora z
+    UruchomionaGra "0..*" --> "0..1" WyeksportowanaGra : uruchomiona z
+
+    note for WyeksportowanaGra "podpisAutora i naPodstawieGry są nieobowiązkowe (FR-26, FR-27, BR-08); gry wyeksportowane przed zmianą CR-01 nie mają żadnego z nich"
+    note for UruchomionaGra "Uruchomiona gra pochodzi z dokładnie jednego źródła: z projektu gry albo z wyeksportowanej gry"
+```
+
+### Na co zwrócić uwagę
+
+- **Dlaczego kompozycja:** Scena nie istnieje bez Projektu gry, Obiekt gry nie istnieje bez Sceny, a Klocek nie istnieje bez Programu z klocków. Po usunięciu całości znikają jej części, a nowy projekt gry zawsze zaczyna od pustej sceny (FR-22, FR-08, FR-01).
+- **Dlaczego remiks to Projekt gry, a nie osobna klasa:** remiks to projekt gry, który Twórca gier może dalej zmieniać (słownik: Projekt gry), a nie nowy rodzaj danych. Odróżnia go tylko asocjacja „powstał z” o krotności 0..1 po stronie Wyeksportowanej gry: zwykły projekt nie ma oryginału, remiks ma jeden (FR-25, BR-07). Oryginał pozostaje nietknięty.
+- **Dlaczego podpis i „na podstawie gry” są w Wyeksportowanej grze:** podpis wpisuje Twórca gier przy eksporcie i jest zapisany tylko w pliku, nie jest obowiązkowy, a stare gry otwierają się bez niego (FR-26, FR-27, BR-08, BR-06).
+- **Dlaczego stan „Wstrzymana”:** zmiana CR-01 wymaga wstrzymania gry na czas podglądu klocków i powrotu do niej, więc stan, który odrzucono w stany.md, pojawia się w typie wyliczeniowym StanGry.
