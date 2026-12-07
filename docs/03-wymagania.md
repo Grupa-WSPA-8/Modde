@@ -74,12 +74,14 @@
 
 | ID    | Reguła                                                                                                                       | Źródło                                              | Uwagi (których FR dotyczy)               |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------------------- |
-| BR-01 | Odbiorca gry może tylko uruchomić wyeksportowaną grę, nie może jej zmieniać.                                                 | słownik: Odbiorca gry                               | FR-18                                    |
+| BR-01 | Odbiorca gry nie może zmieniać wyeksportowanej gry; może ją uruchomić, po wstrzymaniu podejrzeć program z klocków i utworzyć remiks, a plik oryginału pozostaje bez zmian.                                                 | słownik: Odbiorca gry                               | FR-18, FR-24, FR-25, CR-01                                    |
 | BR-02 | Twórca gier układa program wyłącznie ze stałego zestawu klocków i nie może dodawać własnych.                                 | karta projektu, „Zakres IN” i „Główne założenia” | FR-01, FR-03, FR-04, FR-05, FR-06, FR-07; brak potrzeby N-xx |
 | BR-03 | Projekt gry jest zapisywany wyłącznie lokalnie na urządzeniu Twórcy gier, bez kont użytkowników. Twórca gier może sam przenieść plik projektu gry na inne urządzenie poza aplikacją. | karta projektu, „Główne założenia”; N-10 | FR-15, FR-16, FR-22, FR-23; walkthrough P-03.4; priorytet: Must |
 | BR-04 | Odbiorca gry otrzymuje wyeksportowaną grę od Twórcy gier jako plik, bez publikacji w sklepach z aplikacjami.                 | słownik: Odbiorca gry; karta projektu, „Zakres OUT”; N-11 | FR-17, FR-18 |
 | BR-05 | Obiekt gry wykonuje przypisany mu program z klocków dopiero wtedy, gdy wystąpi zdarzenie, do którego ten program przypisano. | słownik: Zdarzenie                                  | FR-02, FR-10                             |
 | BR-06 | Dane osobowe użytkowników nie są zbierane ani przetwarzane.                                                                  | karta projektu, „Główne założenia” | brak FR; zob. NFR-10; brak potrzeby N-xx |
+| BR-07 | Remiks jest niezależną kopią — zmiany w remiksie nie zmieniają pliku wyeksportowanej gry, z której powstał. | CR-01 | FR-25 |
+| BR-08 | Podpis autora jest nieobowiązkowy, wpisuje go sam Twórca gier przy eksporcie i pozostaje on tylko w pliku wyeksportowanej gry, bez wysyłania poza urządzenie. | CR-01 | FR-26; zob. BR-06, NFR-10 |
 
 ## Ograniczenia: Daryna K.
 
@@ -292,7 +294,7 @@ Kryteria akceptacji:
 | Q-10 | Co dokładnie rozumie Pan/Pani przez animację w pierwszym projekcie ucznia? (N-03) | klient |
 | Q-11 | Co powinno się stać, gdy uczeń zapisuje swoją pracę pod nazwą, której już użył? (US-07) | klient |
 | Q-12 | Co powinno się stać, gdy uczeń próbuje przekazać dalej grę, w której program zawiera błąd? (US-08) | klient |
-| Q-13 | Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia? (US-09) | klient |
+| Q-13 | Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia? (US-09) Zamknięte (CR-01, 2026-12-06): do grania edytor Modde nie jest potrzebny, do remiksu jest potrzebny. | klient |
 | Q-14 | Gdzie uczeń zapisuje swoją pracę w pracowni szkolnej i co się z nią dzieje po lekcji, zanim zacznie ją dokańczać w domu? (P-00.5) | klient |
 | Q-15 | Skąd uczniowie dostają ćwiczenia do wykonania w domu i w jakiej formie (np. plik, wydruk, wiadomość)? (P-00.6) | klient |
 | Q-16 | Jak Pan/Pani sprawdza i ocenia prace po ich zebraniu (np. według jakich kryteriów) i ile czasu zajmuje to przy całej klasie? (P-00.10) | klient |
