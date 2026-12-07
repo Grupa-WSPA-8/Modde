@@ -18,6 +18,13 @@ stateDiagram-v2
     Uruchomiona --> Zatrzymana : naciśnięcie przycisku „Stop” (FR-11, NFR-03)
     Zatrzymana --> Uruchomiona : ponowne uruchomienie w edytorze (FR-10)
     Zatrzymana --> [*] : powrót do programu z klocków
+    Uruchomiona --> Wstrzymana : wstrzymanie wyeksportowanej gry [tryb odtwarzania] (US-11, FR-24)
+    Wstrzymana --> Uruchomiona : powrót do gry (US-11)
+    Wstrzymana --> [*] : utworzenie remiksu (FR-25, UC-09)
+    note right of Wstrzymana
+        Podgląd programu z klocków
+        bez możliwości zmiany (BR-01)
+    end note
 ```
 
 | Z | Do | Zdarzenie | Warunek | Kto / co | Wymaganie |
@@ -29,12 +36,15 @@ stateDiagram-v2
 | Uruchomiona | Zatrzymana | naciśnięcie przycisku „Stop” | — | Twórca gier | FR-11, NFR-03, UC-05 (kroki 6–7), P-01.10, P-01.11 |
 | Zatrzymana | Uruchomiona | ponowne uruchomienie gry w edytorze | — | Twórca gier | FR-10, UC-05 (7a) |
 | Zatrzymana | — | powrót do programu z klocków | — | Twórca gier | UC-05 (7a), P-01.4 |
+| Uruchomiona | Wstrzymana | wstrzymanie wyeksportowanej gry | gra uruchomiona w trybie odtwarzania | Odbiorca gry | US-11, FR-24, BR-01, CR-01 |
+| Wstrzymana | Uruchomiona | powrót do gry | — | Odbiorca gry | US-11, CR-01 |
+| Wstrzymana | — | utworzenie remiksu | Odbiorca gry ma edytor Modde | Odbiorca gry | FR-25, BR-07, UC-09, CR-01 |
 
 Przejścia z FR-12 i FR-13 są przejściami wewnętrznymi (pokazane w notatce na diagramie): nie zmieniają stanu, bo żaden dokument nie mówi, że po nich gra się zatrzymuje (zob. Otwarte kwestie).
 
 ## Decyzja projektowa
 
-Stan „Wstrzymana” (pauza) odrzuciliśmy, bo żadne FR ani historyjka nie mówi o wstrzymaniu gry i wznowieniu jej od tego samego miejsca. Jedynym sposobem przerwania gry jest przycisk „Stop” (FR-11), po którym gra jest zatrzymana, a nie wstrzymana. Stan bez wymagania byłby podejrzany, dlatego dodamy go dopiero wtedy, gdy wymaga tego zmiana wymagań.
+Stan „Wstrzymana” (pauza) wcześniej odrzuciliśmy, bo żadne FR ani historyjka nie mówiły o wstrzymaniu gry i wznowieniu jej od tego samego miejsca, a stan bez wymagania byłby podejrzany. Zmiana CR-01 wprowadziła takie wymaganie: Odbiorca gry wstrzymuje wyeksportowaną grę, aby podejrzeć jej program z klocków, i wraca do gry od miejsca wstrzymania (FR-24, US-11). Dlatego dodaliśmy stan „Wstrzymana”, ale tylko dla wyeksportowanej gry w trybie odtwarzania. W edytorze nadal jedynym sposobem przerwania gry jest przycisk „Stop” (FR-11), po którym gra jest zatrzymana, a nie wstrzymana.
 
 ## Otwarte kwestie
 
