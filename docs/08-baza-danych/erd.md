@@ -67,7 +67,7 @@ erDiagram
     }
 ```
 
-## Klasy
+## Klasy bez tabeli
 
 Klasa UruchomionaGra istnieje tylko w pamięci aplikacji w trakcie gry, więc nie ma własnej tabeli, a jej stan (Uruchomiona, Zatrzymana i Wstrzymana ze zmiany CR-01) nie jest zapisywany ani w pliku projektu gry, ani w pliku wyeksportowanej gry.
 
