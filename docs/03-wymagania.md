@@ -372,6 +372,6 @@ Kryteria akceptacji:
 
 ## Historia zmian
 
-| Wersja | Data | Zmiana |
-|---|---|---|
-| 0.5 | 2026-12-07 | CR-01 (CR-01: Podgląd klocków, remiks i podpis autora wyeksportowanej gry #165): zmienione BR-01 (poprzednie brzmienie: «Odbiorca gry może tylko uruchomić wyeksportowaną grę, nie może jej zmieniać.»); dodane FR-24–FR-27, BR-07, BR-08, US-11–US-13; zamknięte Q-13. |
+| Wersja | Data       | Zmiana                                                                                                                                                                                                                                                                  |
+| ------ | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.5    | 2026-12-07 | CR-01 (CR-01: Podgląd klocków, remiks i podpis autora wyeksportowanej gry #165): zmienione BR-01 (poprzednie brzmienie: «Odbiorca gry może tylko uruchomić wyeksportowaną grę, nie może jej zmieniać.»); dodane FR-24–FR-27, BR-07, BR-08, US-11–US-13; zamknięte Q-13. |
