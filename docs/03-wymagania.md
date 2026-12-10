@@ -1,7 +1,7 @@
 # Wymagania — Modde
 
-**Wersja:** 0.4
-**Data:** 2026-11-14
+**Wersja:** 0.5
+**Data:** 2026-12-07
 **Autorzy:** Arsenii Liapin, Bekzhigit Kuatbek, Daryna Melnyk, Daryna Kotiash, Temirlan Kalibekov
 
 ## Zasady wypełniania
@@ -369,3 +369,9 @@ Kryteria akceptacji:
 | Q-16 | Jak Pan/Pani sprawdza i ocenia prace po ich zebraniu (np. według jakich kryteriów) i ile czasu zajmuje to przy całej klasie? (P-00.10) | klient |
 | Q-17 | Co robi Pan/Pani, gdy zebrana praca nie otwiera się na komputerze? (P-00.9) | klient |
 | Q-18 | Kiedy i na jakich zasadach uczeń ma dostęp do komputera w pracowni szkolnej po lekcji, np. gdy zapomni zapisać swoją pracę? (P-03.2) | klient |
+
+## Historia zmian
+
+| Wersja | Data       | Zmiana                                                                                                                                                                                                                                                                  |
+| ------ | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.5    | 2026-12-07 | CR-01 (CR-01: Podgląd klocków, remiks i podpis autora wyeksportowanej gry #165): zmienione BR-01 (poprzednie brzmienie: «Odbiorca gry może tylko uruchomić wyeksportowaną grę, nie może jej zmieniać.»); dodane FR-24–FR-27, BR-07, BR-08, US-11–US-13; zamknięte Q-13. |
