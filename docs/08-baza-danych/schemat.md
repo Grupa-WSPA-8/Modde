@@ -41,20 +41,14 @@ Modde nie używa SZBD, bo jest jedną aplikacją lokalną bez serwera (ADR-002),
 | klocek             | id                   | integer | PK                        | nie  | unikalne w pliku                                                                                              | FR-01                                            |
 | klocek             | program_z_klockow_id | integer | FK → program_z_klockow.id | nie  | —                                                                                                             | FR-01, FR-11                                     |
 | klocek             | rodzaj               | string  | —                         | nie  | jedna z wartości: `zmiana_zmiennej`, `zmiana_polozenia`, `sprawdzenie_kolizji`, `warunek`, `petla`            | BR-02, FR-03, FR-04, FR-05, FR-06, FR-07         |
-| klocek             | parametry            | string  | —                         | nie  | zgodne z rodzajem klocka, np. wartość, o jaką zmienia się zmienna                                             | FR-03, FR-05, UC-04 krok 4                       |
+| klocek             | parametry            | object  | —                         | nie  | obiekt JSON                                                                                                   | FR-03, FR-05, UC-04 krok 4                       |
 | klocek             | kolejnosc            | integer | —                         | nie  | ≥ 1; unikalna w obrębie jednego programu z klocków                                                            | FR-01, FR-11, NFR-03, słownik: Program z klocków |
 | wyeksportowana_gra | id                   | integer | PK                        | nie  | unikalne w pliku                                                                                              | FR-17                                            |
 | wyeksportowana_gra | projekt_gry_id       | integer | FK → projekt_gry.id       | nie  | UNIQUE: plik wyeksportowanej gry zawiera dokładnie jedną pełną kopię projektu gry                             | FR-17, FR-18, BR-04                              |
 | wyeksportowana_gra | tylko_do_odczytu     | boolean | —                         | nie  | zawsze `true`                                                                                                 | BR-01, FR-18                                     |
 | wyeksportowana_gra | podpis_autora        | string  | —                         | tak  | nieobowiązkowy; brak w plikach sprzed zmiany CR-01                                                            | FR-26, BR-08, BR-06, NFR-10                      |
 | wyeksportowana_gra | na_podstawie_gry     | string  | —                         | tak  | migawka podpisu autora oryginału; wypełniana tylko przy eksporcie remiksu; brak w plikach sprzed zmiany CR-01 | FR-27, BR-07, BR-08                              |
-| wyeksportowana_gra | wersja_formatu       | integer | —                         | nie  | ≥ 1; nowa wersja formatu dla plików z polami zmiany CR-01                                                     | ADR-004, NFR-08                                  |
-## Świadome odstępstwa od 3NF
-
-- `projekt_gry.na_podstawie_gry` i `wyeksportowana_gra.na_podstawie_gry` powtarzają podpis autora oryginału jako migawkę, a nie jako klucz obcy, bo oryginał jest w innym pliku, którego na urządzeniu może już nie być (FR-27, BR-07).
-- `wyeksportowana_gra` zawiera pełną kopię projektu gry w tym samym pliku, a nie odwołanie do pliku projektu gry, bo wyeksportowana gra to gotowy plik zawierający cały projekt gry (słownik: Wyeksportowana gra).
-
-## Reguły biznesowe — gdzie egzekwowane
+| wyeksportowana_gra | wersja_formatu       | integer | —                         | nie  | ≥ 1; nowa wersja formatu dla plików z polami zmiany CR-01                                                     | ADR-004, NFR-08                                  |## Reguły biznesowe — gdzie egzekwowane
 
 Kolumna „Plik / format” zastępuje kolumnę „Baza” z szablonu, bo Modde nie ma SZBD, a ograniczenia zapisane w pliku sprawdza aplikacja przy wczytaniu pliku.
 
