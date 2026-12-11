@@ -1,7 +1,5 @@
 # Macierz śledzenia — Modde
 
-# Macierz śledzenia — Modde
-
 **Wersja:** 0.5
 
 | Potrzeba / źródło | Wymaganie | Historyjka | Priorytet | Proces | PU | Klasa / stan | Tabela / ograniczenie |
