@@ -1,16 +1,15 @@
 # UC-08: Zagraj w otrzymaną grę
 
-| Pole | Wartość |
-|---|---|
-| ID | UC-08 |
-| Nazwa | Zagraj w otrzymaną grę |
-| Aktor główny | Odbiorca gry |
-| Aktorzy pomocniczy | System operacyjny urządzenia |
-| Wymagania | FR-18, FR-19, FR-14, FR-24, NFR-01, NFR-08 |
-| Historyjki / proces | US-09; P-02.4–P-02.7 |
-| Warunki początkowe | Odbiorca gry otrzymał plik wyeksportowanej gry; do grania nie potrzebuje edytora Modde (Q-13 zamknięte w CR-01). |
-| Wyzwalacz | Odbiorca gry chce zagrać w grę otrzymaną od Twórcy gier i otwiera otrzymany plik wyeksportowanej gry na swoim telefonie. |
-
+| Pole                | Wartość                                                                                                                        |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| ID                  | UC-08                                                                                                                          |
+| Nazwa               | Zagraj w otrzymaną grę                                                                                                         |
+| Aktor główny        | Odbiorca gry                                                                                                                   |
+| Aktorzy pomocniczy  | System operacyjny urządzenia                                                                                                   |
+| Wymagania           | FR-18, FR-19, FR-14, FR-24, NFR-01, NFR-08                                                                                     |
+| Historyjki / proces | US-09; P-02.4–P-02.7                                                                                                           |
+| Warunki początkowe  | Odbiorca gry otrzymał plik wyeksportowanej gry, ma zainstalowaną aplikację Modde i otwiera grę w trybie odtwarzania (ADR-002). |
+| Wyzwalacz           | Odbiorca gry chce zagrać w grę otrzymaną od Twórcy gier i otwiera otrzymany plik wyeksportowanej gry na swoim telefonie.       |
 ## Scenariusz główny
 
 1. Odbiorca gry otwiera otrzymany plik wyeksportowanej gry na swoim telefonie (NFR-08).
@@ -38,9 +37,11 @@
 
 ## Wyjątki
 
-**W1. Plik nie otwiera się (krok 1; P-02, W-1).** Plik wyeksportowanej gry nie otwiera się na telefonie Odbiorcy gry, a gra nie zostaje uruchomiona (NFR-08); dalsze działanie Odbiorcy gry i Twórcy gier jest do ustalenia (zob. Otwarte kwestie, Q-13).
+**W1. Plik nie otwiera się (krok 1; P-02, W-1).** Plik wyeksportowanej gry nie otwiera się na telefonie Odbiorcy gry, a gra nie zostaje uruchomiona; System wyświetla komunikat, że pliku nie można otworzyć, i podpowiada poproszenie Twórcy gier o ponowny eksport (NFR-08, P-02 W-1).
 
 **W2. Próba zmiany programu z klocków (kroki 4–8; P-02, W-3).** Odbiorca gry próbuje zmienić program z klocków otrzymanej gry w trybie odtwarzania, a System nie pozwala na zmianę i gra pozostaje taka, jaką przygotował Twórca gier; możliwy jest tylko podgląd programu z klocków po wstrzymaniu gry i utworzenie remiksu (BR-01, FR-24, FR-25); scenariusz wraca do kroku, w którym Odbiorca gry był przed próbą zmiany.
+
+**W3. Gra poza sklepem z aplikacjami (krok 1).** Odbiorca gry szuka otrzymanej gry w sklepie z aplikacjami, a gra nie jest w nim publikowana (BR-04); Odbiorca gry może zagrać dopiero po otrzymaniu pliku wyeksportowanej gry od Twórcy gier, a scenariusz wraca do kroku 1.
 
 **W3. Gra poza sklepem z aplikacjami (krok 1).** Odbiorca gry szuka otrzymanej gry w sklepie z aplikacjami, a gra nie jest w nim publikowana (BR-04); Odbiorca gry może zagrać dopiero po otrzymaniu pliku wyeksportowanej gry od Twórcy gier, a scenariusz wraca do kroku 1.
 
@@ -60,9 +61,9 @@
 
 ## Otwarte kwestie
 
-1. Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia (Q-13)? W warunkach początkowych przyjęto roboczo, że Odbiorca gry ma Modde (ADR-002); wymaga to potwierdzenia z klientem. **Zamknięte przez CR-01:** do grania edytor Modde nie jest potrzebny, do remiksu jest potrzebny.
+1. Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia (Q-13)? **Zamknięte przez CR-01 (ADR-002):** Odbiorca gry ma aplikację Modde i otwiera grę w trybie odtwarzania; do grania edytor Modde nie jest potrzebny, do remiksu jest potrzebny.
 2. Co powinien zobaczyć kolega, który po raz pierwszy uruchamia czyjąś grę, żeby od razu wiedzieć, co ma robić (Q-09)? Potrzeba N-12 mówi o tym, co jest jego postacią, co dzieje się po dotknięciu ekranu i jaki ma wynik.
-3. Co robi Odbiorca gry i co robi Twórca gier, gdy plik wyeksportowanej gry nie otwiera się (P-02, W-1; Q-13)? **Zamknięte przez CR-01** (Q-13: do grania edytor Modde nie jest potrzebny).
+3. Co robi Odbiorca gry i co robi Twórca gier, gdy plik wyeksportowanej gry nie otwiera się (P-02, W-1; Q-13)? **Zamknięte (ADR-002):** System wyświetla komunikat, że pliku nie można otworzyć, i podpowiada poproszenie Twórcy gier o ponowny eksport (wyjątek W1).
 4. Czy wynik jest widoczny, gdy Twórca gier nie wybrał żadnej zmiennej do wyświetlenia? FR-14 mówi o zmiennej wybranej przez Twórcę gier.
 5. Wartości z NFR-01 (m.in. 100 ms oraz parametry telefonu) są wartościami założonymi przez zespół, do potwierdzenia.
 6. W jaki sposób System operacyjny urządzenia przekazuje plik wyeksportowanej gry do Modde? ADR-002 mówi tylko, że plik otwiera się w Modde bezpośrednio z komunikatora.

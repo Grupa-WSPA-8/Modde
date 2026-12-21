@@ -65,7 +65,7 @@ Co zyskujemy:
 
 Co tracimy / jakie są ryzyka:
 - Brak synchronizacji między urządzeniami. Projekt gry można przenieść na inne urządzenie tylko ręcznie jako plik (P-03.4). Sposób przeniesienia pozostaje nieustalony (Q-04).
-- Odbiorca gry potrzebuje Modde, aby uruchomić wyeksportowaną grę. Do potwierdzenia z klientem (Q-13).
+- Wyeksportowaną grę otwiera ta sama aplikacja Modde w trybie odtwarzania. Odbiorca gry instaluje Modde, ale do grania nie korzysta z edytora; edytor jest częścią tej samej aplikacji i jest potrzebny dopiero do remiksu. Tak rozumiemy odpowiedź klienta na Q-13 („do grania edytor nie jest potrzebny, do remiksu tak”) w CR-01 ([CR-01: Podgląd klocków, remiks i podpis autora wyeksportowanej gry #165](https://github.com/Grupa-WSPA-8/Modde/issues/165)).
 - Spełnienie NFR-09 jest trudniejsze niż w aplikacji webowej: potrzebna jest wersja aplikacji na komputer, która nie wymaga instalacji.
 - Całe wykonywanie gry odbywa się na urządzeniu, więc wydajność zależy od telefonu Twórcy gier lub Odbiorcy gry (NFR-01, NFR-02).
 - W jednej aplikacji łatwo obejść granice modułów. Jeśli moduły zaczną sięgać do cudzych danych, zmiana jednego modułu zepsuje pozostałe.

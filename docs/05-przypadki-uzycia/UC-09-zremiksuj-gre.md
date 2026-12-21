@@ -1,15 +1,15 @@
 # UC-09: Zremiksuj grę
 
-| Pole | Wartość |
-|---|---|
-| ID | UC-09 |
-| Nazwa | Zremiksuj grę |
-| Aktor główny | Odbiorca gry |
-| Aktorzy pomocniczy | System operacyjny urządzenia |
-| Wymagania | FR-24, FR-25, FR-27, BR-07 |
-| Historyjki / proces | US-12 |
-| Warunki początkowe | Odbiorca gry uruchomił otrzymaną grę z pliku wyeksportowanej gry utworzonej po zmianie CR-01 i ma Modde (do remiksu potrzebny jest edytor, CR-01). |
-| Wyzwalacz | Odbiorca gry chce zobaczyć, jak gra jest zrobiona, i zrobić własną kopię do przerabiania. |
+| Pole                | Wartość                                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ID                  | UC-09                                                                                                                                                 |
+| Nazwa               | Zremiksuj grę                                                                                                                                         |
+| Aktor główny        | Odbiorca gry                                                                                                                                          |
+| Aktorzy pomocniczy  | System operacyjny urządzenia                                                                                                                          |
+| Wymagania           | FR-24, FR-25, FR-27, BR-07                                                                                                                            |
+| Historyjki / proces | US-12                                                                                                                                                 |
+| Warunki początkowe  | Odbiorca gry uruchomił otrzymaną grę z pliku wyeksportowanej gry utworzonej po zmianie CR-01 i ma aplikację Modde (edytor jest jej częścią, ADR-002). |
+| Wyzwalacz           | Odbiorca gry chce zobaczyć, jak gra jest zrobiona, i zrobić własną kopię do przerabiania.                                                             |
 
 ## Scenariusz główny
 
@@ -30,7 +30,7 @@
 
 ## Wyjątki
 
-**W1. Brak edytora Modde na urządzeniu (krok 4).** Odbiorca gry nie ma na urządzeniu edytora Modde, a do remiksu potrzebny jest edytor (CR-01); System nie tworzy remiksu, a Odbiorca gry może dalej tylko grać w otrzymaną grę (UC-08).
+**W1. Brak edytora Modde na urządzeniu (krok 4).** Nie występuje: edytor jest częścią aplikacji Modde, którą Odbiorca gry ma już do grania (ADR-002).
 
 **W2. Plik wyeksportowany przed zmianą CR-01 (kroki 2–4).** Otrzymana gra pochodzi z pliku wyeksportowanego przed zmianą CR-01, który nie ma podglądu klocków; remiks jest niedostępny, a Odbiorca gry może dalej tylko grać w otrzymaną grę (UC-08).
 
@@ -50,5 +50,5 @@
 ## Otwarte kwestie
 
 1. Wariant, w którym autor może zabronić remiksu swojej gry, jest poza zakresem tego przypadku użycia.
-2. Co ma zawierać dopisek „na podstawie gry: …”, gdy autor oryginału nie wpisał podpisu?
-3. Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia (Q-13)? Do remiksu potrzebny jest edytor Modde, a do samego grania założono roboczo, że Odbiorca gry ma Modde (UC-08).
+2. Co ma zawierać dopisek „na podstawie gry: …”, gdy autor oryginału nie wpisał podpisu? **Zamknięte:** dopisek zawiera wtedy tylko nazwę gry, np. „na podstawie gry: Las” (schemat.md, `na_podstawie_gry`).
+3. Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia (Q-13)? **Zamknięte (ADR-002):** Odbiorca gry ma aplikację Modde; do grania otwiera grę w trybie odtwarzania, a do remiksu korzysta z edytora, który jest częścią tej samej aplikacji.

@@ -40,4 +40,4 @@
 ## Otwarte kwestie
 
 - **Q-12:** Co powinno się stać, gdy uczeń próbuje przekazać dalej grę, w której program zawiera błąd? (wyjątek 2a)
-- **Q-13:** Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia? (krok 5)
+- **Q-13:** Co musi mieć na telefonie kolega, aby otworzyć grę wysłaną przez ucznia? (krok 5) **Zamknięte przez CR-01:** wyeksportowaną grę otwiera aplikacja Modde w trybie odtwarzania, a do grania Odbiorca gry nie korzysta z edytora (ADR-002).
