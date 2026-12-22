@@ -66,6 +66,7 @@ erDiagram
         tekst na_podstawie_gry "nazwa gry oryginału i, jeśli jest, podpis jej autora, np. „Las, Ola, 7b”; bez podpisu tylko nazwa gry; nieobowiązkowe, tylko przy eksporcie remiksu"
     }
 ```
+
 ## Klasy bez tabeli
 
 Klasa UruchomionaGra istnieje tylko w pamięci aplikacji w trakcie gry, więc nie ma własnej tabeli, a jej stan (Uruchomiona, Zatrzymana i Wstrzymana ze zmiany CR-01) nie jest zapisywany ani w pliku projektu gry, ani w pliku wyeksportowanej gry.
