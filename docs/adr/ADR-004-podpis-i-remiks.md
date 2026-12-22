@@ -59,6 +59,7 @@ Co tracimy / jakie są ryzyka:
 - Zmiana formatu pliku dotyczy modułów `storage/`, interpretera i runnera; może zepsuć pracę innych członków zespołu (R-03).
 - Każdy moduł, który czyta plik wyeksportowanej gry, musi obsłużyć brak tych pól i starszą wersję formatu.
 - Plik wyeksportowanej gry starszej wersji formatu otwiera się bez podglądu programu z klocków i bez podpisu autora.
+- Podgląd programu z klocków zależy od `wersja_formatu`, a nie od braku danych: plik wersji 1 zawiera program z klocków, ale jego autor eksportował grę, zanim podgląd istniał, i nie wiedział, że inni zobaczą jego klocki (`docs/08-baza-danych/schemat.md`, sekcja „Wersje formatu”).
 
 Co musimy zrobić:
 - Opisać szczegóły pól (nazwy, typy, numer nowej wersji formatu) i reguły odczytu plików starszej wersji formatu w `contract/` na zajęciach 12; w analizie wpływu CR-01 wiersz `contract/` jest pracą przyszłą. (Arsenii)

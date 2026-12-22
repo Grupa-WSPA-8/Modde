@@ -20,8 +20,8 @@ erDiagram
         tekst id PK "unikalny w obrębie pliku"
         tekst nazwa
         tekst ustawienia
-        tekst wersja_formatu "ADR-004"
-        tekst na_podstawie_gry "nieobowiązkowe, tylko w remiksie"
+        tekst wersja_formatu "1 — pliki sprzed zmiany CR-01, 2 — pliki po zmianie CR-01; ADR-004"
+        tekst na_podstawie_gry "nazwa gry oryginału i, jeśli jest, podpis jej autora, np. „Las, Ola, 7b”; bez podpisu tylko nazwa gry; nieobowiązkowe, tylko w remiksie"
     }
     scena {
         tekst id PK
@@ -61,9 +61,9 @@ erDiagram
         tekst id PK
         tekst projekt_gry_id FK, UK "jedna kopia projektu gry"
         tak_nie tylko_do_odczytu
-        tekst wersja_formatu "ADR-004"
+        tekst wersja_formatu "1 — pliki sprzed zmiany CR-01, 2 — pliki po zmianie CR-01; ADR-004"
         tekst podpis_autora "nieobowiązkowe"
-        tekst na_podstawie_gry "nieobowiązkowe"
+        tekst na_podstawie_gry "nazwa gry oryginału i, jeśli jest, podpis jej autora, np. „Las, Ola, 7b”; bez podpisu tylko nazwa gry; nieobowiązkowe, tylko przy eksporcie remiksu"
     }
 ```
 

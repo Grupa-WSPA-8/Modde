@@ -41,6 +41,6 @@ Modde nie ma zadań wykonywanych bez udziału użytkownika, dlatego w kolumnie S
 ## Otwarte kwestie
 
 1. Tryb odtwarzania nie chroni pliku przed zmianą poza aplikacją: znacznik „tylko do odczytu” nie blokuje zmian sam z siebie, a plik wyeksportowanej gry znajduje się u Odbiorcy gry. Czy zespół akceptuje to ryzyko, czy potrzebne jest sprawdzanie, czy plik nie został zmieniony?
-2. Czy podgląd programu z klocków ma być dostępny dla gier wyeksportowanych przed zmianą CR-01? Proponowana odpowiedź: nie, bo w takim pliku nie ma danych potrzebnych do podglądu (ADR-004); operacja pokazProgramZKlockow zwraca wtedy błąd PODGLAD_NIEDOSTEPNY.
+2. Czy podgląd programu z klocków ma być dostępny dla gier wyeksportowanych przed zmianą CR-01? **Zamknięte:** nie. Podgląd zależy od `wersja_formatu`: jest niedostępny dla plików wersji 1, bo ich autor eksportował grę, zanim podgląd istniał, i nie wiedział, że inni zobaczą jego klocki ([schemat.md](../08-baza-danych/schemat.md), sekcja „Wersje formatu”; ADR-004); operacja pokazProgramZKlockow zwraca wtedy błąd PODGLAD_NIEDOSTEPNY.
 3. Czy Twórca gier, który otwiera własną wyeksportowaną grę w trybie odtwarzania, działa wtedy jako Odbiorca gry? Macierz zakłada, że tak, bo rola wynika z trybu pracy, ale dokumenty tego nie opisują.
 4. Czy akceptujemy, że bez kont każdy może wpisać przy eksporcie cudzy podpis autora i nie da się tego sprawdzić?
